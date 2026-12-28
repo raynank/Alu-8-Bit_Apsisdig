@@ -1,0 +1,43 @@
+set_io clk J3
+set_frequency clk 50
+
+set_io reset B16
+set_io start C16
+
+set_io opcode[0] D16
+set_io opcode[1] E16
+set_io opcode[2] F16
+
+set_io A[0] G16
+set_io A[1] H16
+set_io A[2] J16
+set_io A[3] K16
+set_io A[4] L16
+set_io A[5] M16
+set_io A[6] N16
+set_io A[7] P16
+
+set_io B[0] R16
+set_io B[1] T16
+set_io B[2] R15
+set_io B[3] P15
+set_io B[4] D14
+set_io B[5] D15
+set_io B[6] E14
+set_io B[7] F14
+
+set_io result[0] B5
+set_io result[1] B4
+set_io result[2] A2
+set_io result[3] A1
+set_io result[4] C5
+set_io result[5] C4
+set_io result[6] B3
+set_io result[7] C3
+
+set_io flags[0] T2
+set_io flags[1] R3
+set_io flags[2] T3
+set_io flags[3] R4
+
+set_io done T5

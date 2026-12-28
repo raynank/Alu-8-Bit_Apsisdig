@@ -9,7 +9,8 @@ ALU menerima dua operand 8-bit dan satu opcode 3-bit. Pengendali empat state men
 | Simulasi Raynan di EDA Playground | [Design](src/design.sv) · [Testbench](tb/testbench.sv) · [8 vektor](tb/test_vectors.txt) · [Model Python](tb/goldenmodel.py) |
 | Hasil delapan operasi | [Log 8/8 PASS](tb/logs/log_pass.txt) · [Waveform 0–820 ns](tb/waveforms/alu_waveform_8_opcode.vcd) |
 | Rancangan | [Diagram blok](docs/diagram/Diagram_Blok_ALU_8bit.png) · [Diagram FSM](docs/diagram/Diagram_FSM_ALU_8bit.png) · [Sumber Draw.io](docs/diagram/Diagram_ALU_8bit.drawio) |
-| Cakupan FPGA | [Status kelompok](fpga/README.md) |
+| Implementasi FPGA | [Sintesis, utilisasi, timing dan bitstream](fpga/README.md) |
+| Implementasi ASIC | [Konfigurasi, layout, timing, daya dan verifikasi fisik](librelane/README.md) |
 
 ## Pembagian tugas
 
