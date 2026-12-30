@@ -2,15 +2,24 @@
 
 Tubes Aplikasi Sistem Digital · ACK3DAB3
 
+Ruang lingkup tubes mencakup simulasi fungsional ALU dan analisis hasil implementasi FPGA serta ASIC melalui perangkat lunak.
+
+## Presentasi
+
+- [Slide presentasi dalam PDF](docs/Presentasi-ALU-8bit-Final.pdf)
+- [Video presentasi di YouTube](https://www.youtube.com/watch?v=ZVAVhX4T8Cw)
+
 ALU menerima dua operand 8-bit dan satu opcode 3-bit. Pengendali empat state mengatur penyimpanan masukan dan pembaruan hasil. Saat `done=1`, keluaran memuat hasil 8-bit dan empat flag. Target periode clock 20 ns setara dengan 50 MHz.
 
 | Kebutuhan | Berkas dan bukti |
 |---|---|
 | Simulasi Raynan di EDA Playground | [Design](src/design.sv) · [Testbench](tb/testbench.sv) · [8 vektor](tb/test_vectors.txt) · [Model Python](tb/goldenmodel.py) |
 | Hasil delapan operasi | [Log 8/8 PASS](tb/logs/log_pass.txt) · [Waveform 0–820 ns](tb/waveforms/alu_waveform_8_opcode.vcd) |
+| Lint RTL | [Log Verilator](tb/logs/lint_verilator.txt) |
 | Rancangan | [Diagram blok](docs/diagram/Diagram_Blok_ALU_8bit.png) · [Diagram FSM](docs/diagram/Diagram_FSM_ALU_8bit.png) · [Sumber Draw.io](docs/diagram/Diagram_ALU_8bit.drawio) |
 | Implementasi FPGA | [Sintesis, utilisasi, timing dan bitstream](fpga/README.md) |
 | Implementasi ASIC | [Konfigurasi, layout, timing, daya dan verifikasi fisik](librelane/README.md) |
+| Perbandingan FPGA dan ASIC | [Ringkasan sumber daya, timing, daya dan area](docs/perbandingan-fpga-asic.md) |
 
 ## Pembagian tugas
 
@@ -66,3 +75,5 @@ Tabel memakai desimal untuk operand dan hasil. Z menandai hasil nol, C menyimpan
 ## Cakupan verifikasi
 
 Desain memakai satu penjumlah untuk ADD dan SUB. Testbench memeriksa reset awal, urutan LOAD → EXECUTE → DONE → IDLE, hasil dan flag untuk satu contoh setiap opcode. Log mencatat delapan transaksi lulus. VCD Icarus Verilog merekam delapan pulsa `done` yang sesuai dengan tabel. Cakupan reset pada tiap state aktif masih perlu diuji secara terpisah.
+
+Lint Verilator dengan `-Wall` selesai dengan exit code 0 untuk `librelane/src/design_alu.sv`. Pada `src/design.sv`, lint melaporkan `DECLFILENAME` karena nama berkas berbeda dari nama modul `design_alu`. Pengulangan dengan hanya pengecualian `-Wno-DECLFILENAME` selesai dengan exit code 0. [Log pemeriksaan](tb/logs/lint_verilator.txt)

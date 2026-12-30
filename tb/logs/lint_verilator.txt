@@ -1,0 +1,29 @@
+Verilator 5.051 devel rev v5.050-301-ge6cee9d54
+Runtime: verilator-wasm 1.0.0 (WebAssembly melalui Node.js v24.18.0)
+
+Command: verilator --lint-only -Wall --top-module design_alu src/design.sv
+SHA-256 source used in lint: a646ab44fe374c39fac737fb58c3ebc2ade7a41803d1541ab08fecbf4c4ffc8f
+SHA-256 Git blob content: a646ab44fe374c39fac737fb58c3ebc2ade7a41803d1541ab08fecbf4c4ffc8f
+%Warning-DECLFILENAME: src/design.sv:3:8: Filename 'design' does not match MODULE name: 'design_alu'
+    3 | module design_alu (
+      |        ^~~~~~~~~~
+                       ... For warning description see https://verilator.org/warn/DECLFILENAME?v=5.051
+                       ... Use "/* verilator lint_off DECLFILENAME */" and lint_on around source to disable this message.
+%Error: Exiting due to 1 warning(s)
+Exit code: 1
+
+Command: verilator --lint-only -Wall -Wno-DECLFILENAME --top-module design_alu src/design.sv
+SHA-256 source used in lint: a646ab44fe374c39fac737fb58c3ebc2ade7a41803d1541ab08fecbf4c4ffc8f
+SHA-256 Git blob content: a646ab44fe374c39fac737fb58c3ebc2ade7a41803d1541ab08fecbf4c4ffc8f
+- V e r i l a t i o n   R e p o r t: Verilator 5.051 devel rev v5.050-301-ge6cee9d54
+- Verilator: Built from 0.030 MB sources in 2 modules, into 0.031 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.030 s (elab=0.002, cvt=0.013, bld=0.000); cpu 0.000 s on 1 threads
+Exit code: 0
+
+Command: verilator --lint-only -Wall --top-module design_alu librelane/src/design_alu.sv
+SHA-256 source used in lint: 6df139eec90775edfed014a55282e26f5eb77552f2c6a8f257e00ba19004af82
+SHA-256 Git blob content: a50206a21055bc51a723f2215a6c75c3c74a3f9dc8c7fb467979df597b5c2c65
+- V e r i l a t i o n   R e p o r t: Verilator 5.051 devel rev v5.050-301-ge6cee9d54
+- Verilator: Built from 0.030 MB sources in 2 modules, into 0.031 MB in 3 C++ files needing 0.000 MB
+- Verilator: Walltime 0.028 s (elab=0.004, cvt=0.011, bld=0.000); cpu 0.000 s on 1 threads
+Exit code: 0

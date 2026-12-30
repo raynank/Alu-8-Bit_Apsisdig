@@ -9,4 +9,4 @@
 | [Timing setelah routing](build/02_pnr_timing.log) | nextpnr memperkirakan Fmax 137,23 MHz dan menyatakan target 50 MHz terpenuhi |
 | [Analisis icetime](build/03_timing_detail.rpt) | Estimasi jalur kritis 7,60 ns atau 131,50 MHz |
 
-Keluaran implementasi mencakup [netlist](build/alu_fpga.json), [konfigurasi ASC](build/alu_fpga.asc) dan [bitstream](build/alu_fpga.bin). Pengujian pada board fisik belum terdokumentasi. Penyesuaian ketentuan demo fisik menunggu konfirmasi dosen.
+Keluaran build mencakup [netlist](build/alu_fpga.json), [konfigurasi ASC](build/alu_fpga.asc) dan [bitstream](build/alu_fpga.bin). Angka timing di atas berasal dari analisis perangkat lunak setelah perutean.
