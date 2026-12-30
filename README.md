@@ -4,8 +4,9 @@ Tubes Aplikasi Sistem Digital · ACK3DAB3
 
 Ruang lingkup tubes mencakup simulasi fungsional ALU dan analisis hasil implementasi FPGA serta ASIC melalui perangkat lunak.
 
-## Presentasi
+## Laporan dan presentasi
 
+- [Laporan tubes ALU 8-bit (PDF)](docs/Laporan-ALU-8bit.pdf)
 - [Slide presentasi dalam PDF](docs/Presentasi-ALU-8bit-Final.pdf)
 - [Video presentasi di YouTube](https://www.youtube.com/watch?v=ZVAVhX4T8Cw)
 
